@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ModelShed"
+version = "1.0.0"
+description = "Small, fast, CLI-first local model workbench driving the ollama binary."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Sean Shaffer"}]
+keywords = ["ollama", "llm", "gguf", "cli"]
+dependencies = []
+
+[project.scripts]
+modelshed = "modelshed.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+include = ["modelshed*"]
